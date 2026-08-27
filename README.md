@@ -1,52 +1,29 @@
 # Saleem Harness
 
-**Saleem Harness — a personalized fork built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).** Not an official DeepSeek project or release; see [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md) for the upstream project's own naming/branding guidance this fork follows.
-
-English | [中文](README.zh.md)
-
-DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com). This fork rebrands the CLI (`saleem`) and Web UI identity, and ships a preventive tool-call safety guard active by default — see `packages/guard/tool-guard-saleem/` and `packages/client/ui-brand-saleem/` for what changed from upstream.
+A personalized coding-agent CLI (`saleem`) with a preventive tool-call safety guard active by default — see `packages/guard/tool-guard-saleem/` and `packages/client/ui-brand-saleem/`.
 
 It uses an architecture where **everything is a plugin**, and is powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://github.com/cordiverse/paper).
 
 ## Developer preview
 
-DeepSeek Harness is currently in _developer preview_ and is iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**
+Currently in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**
 
 ## Run
 
-### Run from `npm`
-
-Install `Node.js`, then run:
+Build from source, then run alongside (not replacing) any other harness install on the same machine:
 
 ```sh
-npx @deepseek-ai/dsh web
-```
-
-The command starts the Web UI at `http://127.0.0.1:3080` by default and opens it in the default browser for a local launch. An SSH launch only prints the host URL because the SSH client or editor owns the local forwarded address. Pass `--no-open` to run the server without opening a browser. See [Web UI guide](docs/user/guide/index.md).
-
-### Run from source
-
-To run from a repository checkout:
-
-```sh
-git clone https://github.com/deepseek-ai/deepseek-harness.git
-cd deepseek-harness
 pnpm install
 pnpm run build
-pnpm dsh web
+cd apps/cli
+npm link
 ```
 
-`pnpm run build` prepares the repository artifacts. `pnpm dsh web` uses those built artifacts without rebuilding.
+```sh
+saleem web
+```
 
-## Community and support
-
-- Feel free to submit feedback or bug reports through [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
-- Add the [`dsh-plugin`](https://github.com/topics/dsh-plugin) topic to your plugin repository for discoverability.
-- Join <a href="https://discord.gg/Ycq5dCaS4">DeepSeek Harness Discord community</a>.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+Starts the Web UI at `http://127.0.0.1:3080` by default and opens it in the default browser for a local launch. Pass `--no-open` to run the server without opening a browser.
 
 ## Development
 

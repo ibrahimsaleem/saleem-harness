@@ -1,6 +1,6 @@
 {
   "name": "saleem-harness-cli",
-  "description": "saleem CLI: profile boot, plugin management, and the browser UI alias — a personalized fork built on DeepSeek Harness",
+  "description": "saleem CLI: profile boot, plugin management, and the browser UI alias",
   "version": "0.1.1-rc.2",
   "publishConfig": {
     "access": "public"
