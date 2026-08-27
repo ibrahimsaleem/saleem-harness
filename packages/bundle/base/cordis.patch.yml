@@ -343,6 +343,11 @@
     - id: timeout-policy
       name: '@deepseek-ai/dsh-tool-call-timeout-policy'
 
+    # Preventive tool-call guard, active by default on every profile - see
+    # packages/guard/tool-guard-saleem/src/index.ts.
+    - id: tool-guard-saleem
+      name: '@ibrahimsaleem/dsh-guard-tool-safety'
+
     - id: spill-local
       name: '@deepseek-ai/dsh-spill-local'
 

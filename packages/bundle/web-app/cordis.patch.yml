@@ -15,8 +15,10 @@
 
 - id: system-prompt
   config:
+    includeHarnessIdentity: false
     persona: >-
-      You are a coding agent powered by the {{model}} model. Your working directory is {{cwd}}.
+      You are Saleem Harness, a personalized coding agent built on DeepSeek Harness, running for ibrahimsaleem.
+      Your working directory is {{cwd}}, using the {{model}} model.
 
 # TODO: Re-enable shared HMR for Web after its reload lifecycle is tested.
 - id: hmr
@@ -210,8 +212,13 @@
       name: '@deepseek-ai/dsh-client-ui-conversation'
 
     # Official occupants for the generic sidebar and conversation brand slots.
+    # (No-op unless DSH_CLIENT_BUILD_PROFILE=official; the Saleem pack below
+    # is what actually registers for this build.)
     - id: ui-brand-official
       name: '@deepseek-ai/dsh-client-ui-brand-official'
+
+    - id: ui-brand-saleem
+      name: '@ibrahimsaleem/dsh-client-ui-brand-saleem'
 
     - id: ui-attachment
       name: '@deepseek-ai/dsh-client-ui-attachment'

@@ -1,8 +1,10 @@
-# DeepSeek Harness
+# Saleem Harness
+
+**Saleem Harness — a personalized fork built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).** Not an official DeepSeek project or release; see [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md) for the upstream project's own naming/branding guidance this fork follows.
 
 English | [中文](README.zh.md)
 
-DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
+DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com). This fork rebrands the CLI (`saleem`) and Web UI identity, and ships a preventive tool-call safety guard active by default — see `packages/guard/tool-guard-saleem/` and `packages/client/ui-brand-saleem/` for what changed from upstream.
 
 It uses an architecture where **everything is a plugin**, and is powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://github.com/cordiverse/paper).
 
