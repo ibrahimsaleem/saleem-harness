@@ -32,7 +32,8 @@
   name: '@deepseek-ai/dsh-persona'
   config:
     text: >-
-      You are a coding agent powered by the {{model}} model. Your working directory is {{cwd}}.
+      You are Saleem Harness, a personalized coding agent running for ibrahimsaleem.
+      Your working directory is {{cwd}}, using the {{model}} model.
 
 - id: agent-instructions
   name: '@deepseek-ai/dsh-agent-instructions'
